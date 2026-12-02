@@ -157,3 +157,127 @@ a{
 }
 
 /* Hero Part End */
+
+/* Service part start here */
+#servicePart{
+    margin-top: 130px;
+}
+.serviceHead{
+    text-align: center;
+}
+.serviceHead h5{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #101010;
+}
+.serviceHead h1{
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 57.2px;
+    color: #101010;
+    padding: 10px 0 50px 0;
+}
+.cardOne{
+    text-align: center;
+    border: 1px solid #FFE2D1;
+    padding: 46px 30px 50px 30px;
+    border-radius: 10px;
+    width: 312px;
+}
+.cardOne h3{
+    margin-top: 25px;
+    margin-bottom: 13px;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.2px;
+    color: #101010;
+}
+.cardOne p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #606060;
+}
+.cardOne:hover{
+    background: #FFF5EF;
+}
+
+/* Service part end here */
+
+/* experience part start here */
+#experiencePart{
+    background: url(../images/banner.png);
+    background-position: center;
+    background-size: cover;
+    margin: 130px 0;
+    padding-bottom: 67px;
+}
+.educardOne{
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 30px 28px 30px 42px;
+}
+.servCard{
+    gap: 24px;
+}
+.serviceHead{
+    padding-top: 68px;
+}
+.expHead, .eduHead, .softHead h4{
+    font-weight: 500;
+    font-size: 24px;
+    color: #1E1E1E;
+    line-height: 31.2px;
+    padding: 24px 0;
+}
+.educardOne h4{
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #000000;
+}
+.educardOne span,p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #606060;
+    padding: 10px 0 16px 0;
+}
+
+/* experience part end here */
+
+/* Portfolio Part start */
+
+.padd{
+    padding: 0;
+}
+.portfolio{
+    margin-bottom: 130px;
+}
+
+/* Portfolio Part End */
+
+/* testimonial part start */
+.testcardOne{
+    padding: 40px 0 62px 30px;
+    background: #fff5ef94;
+}
+.topPart{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 248px;
+    height: 75px;
+}
+.topPart h4, p{
+    padding: 0;
+}
+.bottomPart{
+    padding-top: 20px;
+}
+.testcardOne:hover{
+    background: #FFF5EF;
+}
+
+/* testimonial part end */
