@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+    font-family: "Jost", sans-serif;
+}
+ul, li{
+    list-style-type: none;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 27px 0;
+}
+.menulist ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+.menulist ul li a{
+    color: #101010;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px; 
+}
+.navBtn button{
+    border: none;
+    border-radius: 6px;
+    background: #FF6B00;
+    padding: 15px 32px;
+}
+.navBtn button a{
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #FFFFFF;
+}
+
+/* Header End */
+
+/* banner Start */
+
+#bannerPart{
+    background: url(../images/banner.png);
+    background-position: center;
+    background-size: cover;
+}
+.bannerleft h5{
+    color: #101010;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    padding-top: 192px;
+}
+.bannerleft h1{
+    color: #101010;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 95px;
+    width: 678px;
+    padding-top: 10px;
+    padding-bottom: 46px;
+}
+.bannerleft p{
+    color: #606060;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30.6px;
+}
+.padding{
+    padding-top: 50px;
+    padding-bottom: 192px;
+}
+.bannerRight img{
+    padding-left: 37.21px;
+}
+
+/* BannerPart end */
+
+/* Hero Part start */
+
+.heroleft{
+    margin-top: 128px;
+}
+.heroRight{
+    margin-top: 208px;
+}
+.heroRight h5{
+    color: #101010;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+}
+.heroRight h1{
+    color: #101010;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 57.2px;
+    width: 392px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.heroRight p{
+    color: #606060;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30.6px;
+    margin-bottom: 50px;
+}
+.iconpart .iconleft{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.iconpart h4{
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+    color: #101010;
+}
+.iconpart h4 span{
+    color: #FF6B00;
+    line-height: 150%;
+}
+.iconright{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.iconpart{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.checkbox{
+    color: #101010;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+}
+.checkbox i{
+    color: #FF6B00;
+}
+.checkbox .top{
+    margin-bottom: 20px;
+}
+.checkbox .bottom{
+    margin-bottom: 50px;
+}
+
+/* Hero Part End */
