@@ -262,6 +262,7 @@ a{
 .testcardOne{
     padding: 40px 0 62px 30px;
     background: #fff5ef94;
+    border: 1px solid #fff5ef94;
 }
 .topPart{
     display: flex;
@@ -278,6 +279,88 @@ a{
 }
 .testcardOne:hover{
     background: #FFF5EF;
+    border: 1px solid black;
+    transition: all linear .3s;
+}
+.marg{
+    margin-top: 62px;
 }
 
 /* testimonial part end */
+
+/* Partner Part start  */
+
+.partOne{
+    border: 2px solid #FFE2D1;
+    width: 200px;
+    height: 130px;
+}
+.partOne img{
+    margin: 30px 0;
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Partner Part End  */
+
+/* blog Part start */
+.blogOne{
+    border: 1px solid #FFE2D1;
+    width: 424px;
+    height: 517px;
+    border-radius: 10px;
+}
+.blogOne p,h4,a{
+    margin-left: 30px;
+}
+.blogOne p{
+    padding-top: 30px;
+}
+.blogOne h4{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.2px;
+    color: #101010;
+}
+.blogOne img{
+    width: 100%;
+}
+.blogOne a{
+    text-align: center;
+    color: #FF6B00;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+/* blog Part end */
+
+/* Contact part start here */
+
+.name input{
+    width: 424px;
+    height: 70px;
+    border: 1px solid #FFE2D1;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #606060;
+}
+.msg input{
+    width: 872px;
+    height: 194px;
+    padding-left: 20px;
+    border: 1px solid #FFE2D1;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #606060;
+    top: 0;
+}
+
+
+/* Contact part end here */
