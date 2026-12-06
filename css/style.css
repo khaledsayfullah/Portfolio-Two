@@ -330,6 +330,10 @@ a{
     color: #FF6B00;
     font-size: 16px;
     font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
 }
 
 
@@ -337,7 +341,7 @@ a{
 
 /* Contact part start here */
 
-.name input{
+.contactName input, .emailName input, .subName input, .phoneCon input, textarea{
     width: 424px;
     height: 70px;
     border: 1px solid #FFE2D1;
@@ -348,9 +352,10 @@ a{
     line-height: 27.2px;
     color: #606060;
 }
-.msg input{
-    width: 872px;
+.msg textarea{
+    width: 865px;
     height: 194px;
+    padding-top: 14px;
     padding-left: 20px;
     border: 1px solid #FFE2D1;
     border-radius: 5px;
@@ -360,7 +365,12 @@ a{
     line-height: 27.2px;
     color: #606060;
     top: 0;
+    margin-top: 30px;
 }
+
+
+
+
 
 
 /* Contact part end here */
