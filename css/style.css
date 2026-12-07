@@ -8,6 +8,7 @@
 ul, li{
     list-style-type: none;
     margin: 0;
+    padding: 0;
 }
 a{
     text-decoration: none;
@@ -341,7 +342,7 @@ a{
 
 /* Contact part start here */
 
-.contactName input, .emailName input, .subName input, .phoneCon input, textarea{
+.form-control{
     width: 424px;
     height: 70px;
     border: 1px solid #FFE2D1;
@@ -351,21 +352,68 @@ a{
     font-weight: 400;
     line-height: 27.2px;
     color: #606060;
+    margin-top: -10px;
 }
-.msg textarea{
-    width: 865px;
+.send-btn a{
+    color: #FFFFFF;
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.send-btn{
+    padding: 15px 32px;
+    background: #FF6B00;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 130px;
+}
+
+.msg{
+    width: 872px;
     height: 194px;
-    padding-top: 14px;
-    padding-left: 20px;
-    border: 1px solid #FFE2D1;
+    margin-top: -10px;
+}
+.contact-info{
+    margin-left: 80px;
+}
+.info-item{
+    display: flex;
+    gap: 20px;
+}
+.info-icon{
+    width: 58px;
+    height: 58px;
+    background: #FFF5EF;
+    font-size: 24px;
+    color: #FF6B00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 5px;
-    padding-left: 20px;
+    margin-top: 30px;
+}
+.top{
+    margin-top: 0 !important;
+}
+.info-item h5{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.2px;
+    color: #101010;
+    margin-top: 30px;
+
+}
+.info-item p{
     font-size: 16px;
     font-weight: 400;
     line-height: 27.2px;
     color: #606060;
-    top: 0;
-    margin-top: 30px;
+    padding: 0;
+    margin-bottom: 0 !important;
 }
 
 
@@ -374,3 +422,58 @@ a{
 
 
 /* Contact part end here */
+
+/* footer part start */
+
+#footerPart{
+    background: url(../images/footerPart.png);
+    background-position: center;
+    background-size: cover;
+    padding-top: 130px;
+}
+.footerleft p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #FFFFFF;
+    width: 300px;
+    padding: 30px 0;
+}
+.footerleft h5{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.2px;
+    color: #FFFFFF;
+    padding-bottom: 112px;
+}
+.footermidleft h5{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.2px;
+    color: #FFFFFF;
+}
+.footermidleft ul li a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #FFFFFF;
+    margin-left: 0 !important;
+}
+.footermidleft ul{
+    padding-top: 57px;
+}
+.followIcon i{
+    width: 42px;
+    height: 42px;
+    background: #FF6B00;
+    font-size: 30px;
+    color: #FFFFFF;   
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+/* footer part end */
