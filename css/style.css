@@ -430,6 +430,7 @@ a{
     background-position: center;
     background-size: cover;
     padding-top: 130px;
+    border-bottom: 2px solid #515151;
 }
 .footerleft p{
     font-size: 16px;
@@ -447,10 +448,42 @@ a{
     padding-bottom: 112px;
 }
 .footermidleft h5{
-    font-size: 24px;
-    font-weight: 500;
-    line-height: 31.2px;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 20px;
     color: #FFFFFF;
+}
+.servicePart h5{
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #FFFFFF;
+}
+.servicePart ul li a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #FFFFFF;
+    margin-left: 0 !important;
+}
+.followPart h5{
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #FFFFFF;
+}
+.footermidleft h5{
+    width: 114px;
+}
+.servicePart h5{
+    width: 109px;
+}
+.followPart ul li a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #FFFFFF;
+    margin-left: 0 !important;
 }
 .footermidleft ul li a{
     font-size: 16px;
@@ -459,8 +492,14 @@ a{
     color: #FFFFFF;
     margin-left: 0 !important;
 }
-.footermidleft ul{
+.footermidleft ul,.servicePart ul, .followIcon{
     padding-top: 57px;
+}
+.followIcon{
+    display: flex;
+    align-items: center;
+    text-align: center; 
+    gap: 20px;
 }
 .followIcon i{
     width: 42px;
@@ -472,8 +511,66 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
-    
+    text-align: center; 
+}
+.footerLocation i, .footerPhone i{
+    color: #FF6B00;
+    font-size: 12px;
+}
+.footerLocation, .footerPhone{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.footerLocation p, .footerPhone p{
+    margin-bottom: 0;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+}
+.footerleft, .footermidleft, .servicePart{
+    padding-right: 187px;
+}
+.followPart{
+    padding: 0;
+}
+.footerLocation{
+    padding-top: 35px;
+}
+.footerPhone{
+    padding-top: 20px;
+}
+.wid{
+    width: 114px;
 }
 
 
 /* footer part end */
+
+/* last Part */
+#lastFooter{
+    background: url(../images/footerPart.png);
+    background-position: center;
+    background-size: cover;
+}
+
+
+.lastRight, .lastleft{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 35px 0;
+}
+.lastPart{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.lastRight p a{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27.2px;
+    color: #606060;
+    margin-left: 0 !important;
+}
