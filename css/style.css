@@ -66,7 +66,7 @@ a{
     font-size: 70px;
     font-weight: 700;
     line-height: 95px;
-    width: 678px;
+    width: 100%;
     padding-top: 10px;
     padding-bottom: 46px;
 }
@@ -105,7 +105,7 @@ a{
     font-size: 44px;
     font-weight: 700;
     line-height: 57.2px;
-    width: 392px;
+    width: 100%;
     padding-top: 10px;
     padding-bottom: 20px;
 }
@@ -184,7 +184,7 @@ a{
     border: 1px solid #FFE2D1;
     padding: 46px 30px 50px 30px;
     border-radius: 10px;
-    width: 312px;
+    width: 100%;
 }
 .cardOne h3{
     margin-top: 25px;
@@ -218,9 +218,11 @@ a{
     background: #FFFFFF;
     border-radius: 10px;
     padding: 30px 28px 30px 42px;
+    width: 100%;
 }
 .servCard{
-    gap: 24px;
+    gap: 20px;
+    justify-content: center;
 }
 .serviceHead{
     padding-top: 68px;
@@ -231,6 +233,7 @@ a{
     color: #1E1E1E;
     line-height: 31.2px;
     padding: 24px 0;
+    margin-left: 150px;
 }
 .educardOne h4{
     font-size: 21px;
@@ -254,6 +257,14 @@ a{
     padding: 0;
 }
 .portfolio{
+    display: flex;
+    gap: 24px;
+    
+}
+.portTwo{
+    margin-top: 24px;
+    display: flex;
+    gap: 24px;
     margin-bottom: 130px;
 }
 
@@ -293,7 +304,7 @@ a{
 
 .partOne{
     border: 2px solid #FFE2D1;
-    width: 200px;
+    width: 100%;
     height: 130px;
 }
 .partOne img{
@@ -307,12 +318,12 @@ a{
 /* blog Part start */
 .blogOne{
     border: 1px solid #FFE2D1;
-    width: 424px;
+    width: 100%;
     height: 517px;
     border-radius: 10px;
 }
-.blogOne p,h4,a{
-    margin-left: 30px;
+.blogOne h4, .blogOne p, .blogOne a{
+    padding-left: 30px;
 }
 .blogOne p{
     padding-top: 30px;
@@ -343,7 +354,7 @@ a{
 /* Contact part start here */
 
 .form-control{
-    width: 424px;
+    width: 100%;
     height: 70px;
     border: 1px solid #FFE2D1;
     border-radius: 5px;
@@ -373,12 +384,12 @@ a{
 }
 
 .msg{
-    width: 872px;
+    width: 100%;
     height: 194px;
     margin-top: -10px;
 }
 .contact-info{
-    margin-left: 80px;
+    margin-left: 0px;
 }
 .info-item{
     display: flex;
